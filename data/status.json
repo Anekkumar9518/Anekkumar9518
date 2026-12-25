@@ -1,47 +1,47 @@
 {
-  "checked": "2026-12-24T10:45:10Z",
+  "checked": "2026-12-25T10:55:27Z",
   "sites": [
     {
       "host": "shubharambhinfraadvisors.com",
       "url": "https://shubharambhinfraadvisors.com/",
       "code": 200,
-      "ms": 1252,
+      "ms": 1175,
       "up": true
     },
     {
       "host": "matrixacres.in",
       "url": "https://www.matrixacres.in/",
-      "code": 200,
-      "ms": 848,
-      "up": true
+      "code": 403,
+      "ms": 117,
+      "up": false
     },
     {
       "host": "visionwavetechnology.com",
       "url": "https://visionwavetechnology.com/",
-      "code": 200,
-      "ms": 356,
-      "up": true
+      "code": 403,
+      "ms": 119,
+      "up": false
     },
     {
       "host": "lmcstore.in",
       "url": "https://lmcstore.in/",
-      "code": 200,
-      "ms": 374,
-      "up": true
+      "code": 403,
+      "ms": 112,
+      "up": false
     },
     {
       "host": "harisabziwala.com",
       "url": "https://harisabziwala.com/",
-      "code": 200,
-      "ms": 379,
-      "up": true
+      "code": 403,
+      "ms": 112,
+      "up": false
     },
     {
       "host": "ezzycommerce.store",
       "url": "https://ezzycommerce.store/",
-      "code": 200,
-      "ms": 759,
-      "up": true
+      "code": 403,
+      "ms": 114,
+      "up": false
     }
   ]
 }
